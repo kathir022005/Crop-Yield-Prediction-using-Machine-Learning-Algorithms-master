@@ -1,0 +1,41 @@
+State_Name,District_Name,Crop_Year,Season,Crop,Area,Production,Soil_Type,Soil_pH,Nitrogen_Level,Phosphorus_Level,Potassium_Level,Avg_Temperature,Rainfall,Irrigation_Type
+Andaman and Nicobar Islands,NICOBARS,2000,Kharif,Arecanut,1254,2000,Clay_Loam,5.8,Medium,Medium,High,28.5,2805.2,Canals
+Andaman and Nicobar Islands,NICOBARS,2000,Kharif,Other Kharif pulses,2,1,Sandy_Loam,6.2,Low,Medium,Low,29.2,2805.2,Rainfed
+Andaman and Nicobar Islands,NICOBARS,2000,Kharif,Rice,102,321,Clay_Loam,6.0,High,High,Medium,28.8,2805.2,Canals
+Andaman and Nicobar Islands,NICOBARS,2000,Whole Year,Banana,176,641,Loam,6.5,Medium,Medium,High,27.5,2805.2,Drip
+Andaman and Nicobar Islands,SOUTH ANDAMAN,2001,Kharif,Rice,150,450,Clay_Loam,6.1,High,Medium,Medium,28.7,3015.7,Canals
+Andaman and Nicobar Islands,SOUTH ANDAMAN,2001,Whole Year,Coconut,300,1200,Sandy_Loam,6.3,Medium,Low,Medium,27.8,3015.7,Rainfed
+Andaman and Nicobar Islands,N & M ANDAMAN,2002,Kharif,Rice,98,310,Clay,5.9,Medium,High,High,28.9,2913.3,Canals
+Andaman and Nicobar Islands,N & M ANDAMAN,2002,Rabi,Wheat,45,120,Loam,6.4,High,Medium,Medium,24.5,2913.3,Sprinkler
+Arunachal Pradesh,LOHIT,2003,Kharif,Rice,200,650,Clay_Loam,5.7,Medium,Medium,Medium,26.5,3043.8,Canals
+Arunachal Pradesh,LOHIT,2003,Kharif,Maize,85,280,Loam,6.1,Medium,Low,Medium,25.8,3043.8,Rainfed
+Arunachal Pradesh,LOHIT,2004,Rabi,Potato,65,980,Sandy_Loam,5.9,High,High,Medium,18.2,3043.8,Sprinkler
+Arunachal Pradesh,LOHIT,2004,Whole Year,Ginger,34,420,Loam,6.2,Medium,Medium,High,22.4,3043.8,Drip
+Punjab,LUDHIANA,2005,Kharif,Rice,1250,4250,Clay_Loam,7.2,High,High,High,30.2,650.5,Canals
+Punjab,LUDHIANA,2005,Rabi,Wheat,1180,3550,Loam,7.4,High,Medium,High,22.8,650.5,Sprinkler
+Punjab,AMRITSAR,2006,Kharif,Rice,980,3200,Sandy_Clay,7.1,High,High,Medium,29.8,720.3,Canals
+Punjab,AMRITSAR,2006,Rabi,Wheat,920,2850,Loam,7.3,High,Medium,High,21.5,720.3,Sprinkler
+Maharashtra,NASHIK,2007,Kharif,Sugarcane,450,31500,Clay_Loam,7.0,Medium,Medium,Medium,28.5,850.7,Drip
+Maharashtra,NASHIK,2007,Rabi,Onion,120,1800,Sandy_Loam,6.8,Medium,High,Low,25.2,850.7,Drip
+Maharashtra,PUNE,2008,Kharif,Soybean,340,510,Loam,6.9,Medium,Medium,Medium,27.8,780.4,Rainfed
+Maharashtra,PUNE,2008,Rabi,Wheat,280,840,Clay_Loam,7.1,Medium,High,Medium,23.4,780.4,Sprinkler
+Karnataka,BANGALORE RURAL,2009,Kharif,Ragi,180,360,Red_Loam,6.2,Low,Medium,Low,26.5,920.8,Rainfed
+Karnataka,BANGALORE RURAL,2009,Whole Year,Coconut,420,1680,Red_Sandy,6.4,Medium,Low,Medium,25.8,920.8,Rainfed
+Karnataka,MYSORE,2010,Kharif,Cotton,560,1120,Black_Clay,7.3,Medium,Medium,High,28.2,890.5,Drip
+Karnataka,MYSORE,2010,Rabi,Sunflower,230,345,Red_Loam,6.5,Low,Medium,Low,24.1,890.5,Rainfed
+Tamil Nadu,COIMBATORE,2011,Kharif,Turmeric,85,1275,Red_Loam,6.8,Medium,High,High,27.5,950.2,Drip
+Tamil Nadu,COIMBATORE,2011,Rabi,Sugarcane,320,22400,Clay_Loam,7.2,High,High,High,26.8,950.2,Drip
+Tamil Nadu,MADURAI,2012,Kharif,Rice,280,980,Clay,6.9,High,Medium,Medium,29.1,870.6,Canals
+Tamil Nadu,MADURAI,2012,Whole Year,Banana,150,600,Loam,7.0,Medium,Medium,High,27.2,870.6,Drip
+Gujarat,AHMEDABAD,2013,Kharif,Cotton,640,1280,Black_Clay,7.5,Medium,Medium,High,30.1,720.8,Drip
+Gujarat,AHMEDABAD,2013,Rabi,Wheat,500,1600,Loam,7.4,High,Medium,Medium,24.8,720.8,Sprinkler
+Uttar Pradesh,LUCKNOW,2014,Kharif,Rice,850,2950,Clay_Loam,7.0,High,High,High,29.4,910.5,Canals
+Uttar Pradesh,LUCKNOW,2014,Rabi,Sugarcane,450,33750,Loam,7.2,Medium,High,High,25.5,910.5,Drip
+West Bengal,MURSHIDABAD,2015,Kharif,Jute,420,6500,Alluvial,6.5,Medium,Medium,Medium,28.1,1800.2,Rainfed
+West Bengal,MURSHIDABAD,2015,Rabi,Potato,300,5100,Sandy_Loam,6.7,High,High,Medium,22.5,1800.2,Sprinkler
+Madhya Pradesh,INDORE,2016,Kharif,Soybean,380,570,Black_Cotton,6.8,Medium,Medium,High,27.3,840.6,Rainfed
+Madhya Pradesh,INDORE,2016,Rabi,Wheat,420,1380,Loam,7.0,High,Medium,Medium,23.0,840.6,Sprinkler
+Kerala,THRISSUR,2017,Whole Year,Coconut,520,2100,Laterite,5.9,Medium,Low,Medium,27.6,2900.4,Rainfed
+Kerala,THRISSUR,2017,Kharif,Rice,240,850,Clay,5.8,High,Medium,Medium,28.4,2900.4,Canals
+Odisha,CUTTACK,2018,Kharif,Rice,600,2100,Clay_Loam,6.2,High,Medium,High,29.0,1500.3,Canals
+Odisha,CUTTACK,2018,Rabi,Green Gram,250,420,Sandy_Loam,6.4,Medium,Medium,Low,25.2,1500.3,Rainfed

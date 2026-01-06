@@ -1,0 +1,33 @@
+State_Name,District_Name,Soil_Type,Soil_pH,Soil_Organic_Carbon,Nitrogen_kg_ha,Phosphorus_kg_ha,Potassium_kg_ha,Avg_Annual_Temp,Avg_Humidity,Elevation_m
+Andaman and Nicobar Islands,NICOBARS,Clay_Loam,5.8,0.85,280,45,350,28.5,85,50
+Andaman and Nicobar Islands,SOUTH ANDAMAN,Sandy_Loam,6.2,0.65,220,35,280,28.2,82,30
+Andaman and Nicobar Islands,N & M ANDAMAN,Clay,5.9,0.92,310,52,420,28.8,87,75
+Arunachal Pradesh,LOHIT,Clay_Loam,5.7,1.15,265,48,380,26.5,78,1200
+Arunachal Pradesh,EAST SIANG,Loam,6.1,1.08,290,55,410,25.8,75,800
+Punjab,LUDHIANA,Clay_Loam,7.2,0.58,350,65,450,26.5,65,250
+Punjab,AMRITSAR,Sandy_Clay,7.1,0.62,340,60,420,26.8,68,230
+Maharashtra,NASHIK,Clay_Loam,7.0,0.72,280,50,380,26.2,70,600
+Maharashtra,PUNE,Loam,6.9,0.68,260,45,360,25.8,65,550
+Karnataka,BANGALORE RURAL,Red_Loam,6.2,0.55,180,35,290,25.5,60,920
+Karnataka,MYSORE,Black_Clay,7.3,0.82,320,58,480,26.8,62,770
+Tamil Nadu,COIMBATORE,Red_Loam,6.8,0.78,300,52,440,27.2,75,450
+Tamil Nadu,MADURAI,Clay,6.9,0.75,295,50,430,28.1,72,150
+Gujarat,AHMEDABAD,Black_Cotton,7.5,0.65,270,40,410,27.9,68,55
+Uttar Pradesh,LUCKNOW,Alluvial,7.1,0.70,310,48,420,26.3,73,123
+West Bengal,MURSHIDABAD,Alluvial,6.5,0.90,285,55,390,27.4,80,20
+Madhya Pradesh,INDORE,Black_Cotton,6.8,0.75,295,50,460,25.9,68,553
+Kerala,THRISSUR,Laterite,5.9,1.20,250,42,370,27.8,88,20
+Odisha,CUTTACK,Clay_Loam,6.2,0.95,270,46,400,27.5,82,40
+Rajasthan,JAIPUR,Sandy,7.8,0.35,120,25,210,28.5,52,430
+Bihar,PATNA,Alluvial,6.9,0.80,300,50,380,26.0,78,53
+Telangana,HYDERABAD,Red_Sandy,6.7,0.60,240,38,350,27.5,65,542
+Haryana,KARNAL,Loam,7.3,0.68,330,58,440,26.4,67,245
+Jharkhand,RANCHI,Red_Loam,6.0,0.85,280,45,390,24.8,70,620
+Assam,KAMRUP,Clay,5.6,1.10,260,50,420,26.9,83,64
+Chhattisgarh,RAIPUR,Clay_Loam,6.3,0.75,310,48,410,27.2,72,290
+Andhra Pradesh,GUNTUR,Red_Loam,6.8,0.58,275,44,370,27.8,68,33
+Himachal Pradesh,SHIMLA,Mountain_Loam,6.2,1.25,250,52,410,18.6,72,2205
+Jammu and Kashmir,SRINAGAR,Mountain_Clay,6.8,1.10,270,50,420,15.2,65,1585
+Meghalaya,EAST KHASI HILLS,Laterite,5.5,1.35,240,48,350,21.3,89,1450
+Goa,NORTH GOA,Sandy_Loam,6.3,0.92,280,40,360,27.6,85,50
+Tripura,WEST TRIPURA,Clay,5.8,1.05,265,45,370,26.5,82,45

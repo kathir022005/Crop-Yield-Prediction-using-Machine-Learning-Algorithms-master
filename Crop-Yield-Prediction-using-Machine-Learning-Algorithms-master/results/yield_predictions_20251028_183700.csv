@@ -1,0 +1,29 @@
+State_Name,District_Name,Crop_Year,Season,Crop,Area,Production,Predicted_Production,Prediction_Error,Error_Percentage,Yield_Efficiency,Yield_Class
+Andaman and Nicobar Islands,NICOBARS,2000,Kharif,Arecanut,1254,2000,339.32,1660.68,83.03,0.27,Low
+Andaman and Nicobar Islands,NICOBARS,2000,Kharif,Other Kharif pulses,2,1,2703.12,-2702.12,-270212.0,1351.56,High
+Andaman and Nicobar Islands,NICOBARS,2000,Kharif,Rice,102,321,2099.04,-1778.04,-553.91,20.58,Low
+Andaman and Nicobar Islands,NICOBARS,2000,Whole Year,Banana,176,641,2723.02,-2082.02,-324.81,15.47,High
+Andaman and Nicobar Islands,SOUTH ANDAMAN,2001,Kharif,Rice,150,450,1086.15,-636.15,-141.37,7.24,Low
+Andaman and Nicobar Islands,SOUTH ANDAMAN,2001,Whole Year,Coconut,300,1200,1114.42,85.58,7.13,3.71,Low
+Andaman and Nicobar Islands,N & M ANDAMAN,2002,Kharif,Rice,98,310,508.54,-198.54,-64.05,5.19,Low
+Andaman and Nicobar Islands,N & M ANDAMAN,2002,Rabi,Wheat,45,120,569.45,-449.45,-374.54,12.65,Low
+Arunachal Pradesh,LOHIT,2003,Kharif,Rice,200,650,-1470.72,2120.72,326.26,-7.35,Low
+Arunachal Pradesh,LOHIT,2003,Kharif,Maize,85,280,-699.06,979.06,349.66,-8.22,Low
+Arunachal Pradesh,LOHIT,2004,Rabi,Potato,65,980,-3367.52,4347.52,443.62,-51.81,Low
+Arunachal Pradesh,LOHIT,2004,Whole Year,Ginger,34,420,-1775.61,2195.61,522.76,-52.22,Low
+Punjab,LUDHIANA,2005,Kharif,Rice,1250,4250,6633.54,-2383.54,-56.08,5.31,High
+Punjab,LUDHIANA,2005,Rabi,Wheat,1180,3550,5429.33,-1879.33,-52.94,4.6,High
+Punjab,AMRITSAR,2006,Kharif,Rice,980,3200,5892.72,-2692.72,-84.15,6.01,High
+Punjab,AMRITSAR,2006,Rabi,Wheat,920,2850,4472.54,-1622.54,-56.93,4.86,High
+Maharashtra,NASHIK,2007,Kharif,Sugarcane,450,31500,5072.47,26427.53,83.9,11.27,High
+Maharashtra,NASHIK,2007,Rabi,Onion,120,1800,4290.23,-2490.23,-138.35,35.75,High
+Maharashtra,PUNE,2008,Kharif,Soybean,340,510,4467.7,-3957.7,-776.02,13.14,High
+Maharashtra,PUNE,2008,Rabi,Wheat,280,840,3934.87,-3094.87,-368.44,14.05,High
+Karnataka,BANGALORE RURAL,2009,Kharif,Ragi,180,360,2002.45,-1642.45,-456.24,11.12,Low
+Karnataka,BANGALORE RURAL,2009,Whole Year,Coconut,420,1680,1975.4,-295.4,-17.58,4.7,Low
+Karnataka,MYSORE,2010,Kharif,Cotton,560,1120,3691.72,-2571.72,-229.62,6.59,High
+Karnataka,MYSORE,2010,Rabi,Sunflower,230,345,1524.29,-1179.29,-341.82,6.63,Low
+Tamil Nadu,COIMBATORE,2011,Kharif,Turmeric,85,1275,2337.8,-1062.8,-83.36,27.5,High
+Tamil Nadu,COIMBATORE,2011,Rabi,Sugarcane,320,22400,2717.42,19682.58,87.87,8.49,High
+Tamil Nadu,MADURAI,2012,Kharif,Rice,280,980,2341.22,-1361.22,-138.9,8.36,High
+Tamil Nadu,MADURAI,2012,Whole Year,Banana,150,600,2255.07,-1655.07,-275.84,15.03,High
